@@ -112,7 +112,7 @@ export default function OverstoryStudioLanding({
   faq,
   cta = DEFAULT_CTA,
   footer = DEFAULT_FOOTER,
-  email = "hello@vayalcode.com",
+  email = "projects.vayalcode@gmail.com",
   season = "summer",
   photo = OVS_PHOTO,
   seed = 7,

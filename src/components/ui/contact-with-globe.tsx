@@ -239,7 +239,7 @@ export default function ContactWithGlobe({
   kicker = "Contact",
   title = "Let’s build something exceptional.",
   description = "Have a project in mind, need a dedicated squad, or want to scale your ad campaigns? Send a few details and our team will reply with next steps.",
-  email = "hello@vayalcode.com",
+  email = "projects.vayalcode@gmail.com",
   copied = false,
   onCopyEmail,
   phone,

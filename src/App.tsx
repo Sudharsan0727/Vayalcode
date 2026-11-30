@@ -213,7 +213,7 @@ export default function App() {
       ) : (
         <OverstoryStudioLanding
           brand="VayalCode"
-          email="hello@vayalcode.com"
+          email="projects.vayalcode@gmail.com"
           season={season}
           seed={season === "autumn" ? 23 : 7}
           status={season === "autumn" ? "Now accepting new client projects for this quarter" : null}
